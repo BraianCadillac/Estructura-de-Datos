@@ -1,3 +1,7 @@
+# Estructuras de Datos — UNQ
+
+## Repositorio con los trabajos prácticos realizados durante la materia Estructuras de Datos de la Universidad Nacional de Quilmes (UNQ).
+
 ### En la materia se trabajaron dos modelos de programación:
 
 Haskell — Modelo denotativo / funcional
